@@ -19,8 +19,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout site branch
         uses: actions/checkout@v4
+        with:
+          ref: iran-war-monitor
 
       - name: Set up Python
         uses: actions/setup-python@v5
